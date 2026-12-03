@@ -13,3 +13,4 @@ C:\Users\user\Documents\ChatGPT\Mini app\ShopApplication\Repository\obj\Debug\ne
 C:\Users\user\Documents\ChatGPT\Mini app\ShopApplication\Repository\obj\Debug\net8.0\refint\Repository.dll
 C:\Users\user\Documents\ChatGPT\Mini app\ShopApplication\Repository\obj\Debug\net8.0\Repository.pdb
 C:\Users\user\Documents\ChatGPT\Mini app\ShopApplication\Repository\obj\Debug\net8.0\ref\Repository.dll
+C:\Users\user\Documents\ChatGPT\Mini app\ShopApplication\Repository\obj\Debug\net8.0\Repository.sourcelink.json

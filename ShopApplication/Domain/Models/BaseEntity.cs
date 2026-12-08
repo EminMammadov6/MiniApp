@@ -1,18 +1,16 @@
 
+namespace Domain.Models;
+
 public abstract class BaseEntity
 {
-    public static int _nextId = 1;
-
-   
     public int Id { get; }
     public string Name { get; set; }
     public DateTime CreatedDate { get; }
 
-    protected BaseEntity(string name)
+    protected BaseEntity(int id, string name)
     {
-        Id = _nextId++;
+        Id = id;
         Name = name;
         CreatedDate = DateTime.Now;
     }
-
 }
